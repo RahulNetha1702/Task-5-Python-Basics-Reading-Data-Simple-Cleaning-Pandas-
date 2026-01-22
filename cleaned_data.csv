@@ -1,0 +1,16 @@
+PassengerId,Survived,Pclass,Name,Sex,Age,Fare,Embarked,AgeGroup,FareBand
+1,0,3,"Braund, Mr. Owen Harris",male,22.0,7.25,S,Young Adult,Low
+2,1,1,"Cumings, Mrs. John Bradley",female,38.0,71.28,C,Adult,Very High
+3,1,3,"Heikkinen, Miss. Laina",female,26.0,7.92,S,Young Adult,Low
+4,1,1,"Futrelle, Mrs. Jacques Heath",female,35.0,53.1,S,Young Adult,High
+5,0,3,"Allen, Mr. William Henry",male,27.0,8.05,S,Young Adult,Low
+6,0,3,"Moran, Mr. James",male,27.0,8.46,Q,Young Adult,Low
+7,0,1,"McCarthy, Mr. Timothy J",male,54.0,51.86,S,Adult,High
+8,1,3,"Palsson, Master. Gosta Leonard",male,2.0,21.07,S,Child,Medium
+9,1,2,"Johnson, Mrs. Oscar W",female,27.0,11.13,S,Young Adult,Medium
+10,0,3,"Nasser, Mr. Nicholas",male,14.0,30.07,C,Teen,High
+11,1,1,"Sandstrom, Miss. Marguerite",female,4.0,16.7,S,Child,Medium
+12,0,3,"Andersson, Mr. Anders",male,39.0,31.28,S,Adult,High
+13,1,2,"Ng, Mr. Fang",male,30.0,13.0,Q,Young Adult,Medium
+14,0,3,"Yasbeck, Mr. Nabil",male,27.0,7.23,S,Young Adult,Low
+15,1,1,"Bonnell, Miss. Elizabeth",female,58.0,26.55,C,Adult,Medium
